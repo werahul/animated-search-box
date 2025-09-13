@@ -1,5 +1,5 @@
 export const DATA = [
-  // { type: "person", name: "Caroline Dribsson", status: "Unactivated" },
+
   { type: "person", name: "Rohan Sharma", status: "Active 2d ago" },
   { type: "file", name: "project_pitch_deck.pdf", location: "Presentations", edited: "3d ago" },
   { type: "person", name: "Aditi Verma", status: "Active 1w ago" },

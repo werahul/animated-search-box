@@ -54,7 +54,7 @@ export default function Home() {
     [filters, query]
   );
 
-  // Handlers
+ 
   const handleInputChange = useCallback((e) => setQuery(e.target.value), []);
   const handleInputFocus = useCallback(() => setShowResults(true), []);
   const handleClear = useCallback(() => setQuery(""), []);
